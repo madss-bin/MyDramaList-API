@@ -35,7 +35,7 @@ async def search_dramas(query: str):
             detail={"code": 500, "error": True, "description": "Internal server error"}
         )
 
-@app.get("/api/id/{slug}")
+@app.get("/api/details/{slug}")
 async def get_drama_details(slug: str):
     """Get drama details by slug"""
     try:
@@ -60,7 +60,7 @@ async def get_drama_details(slug: str):
             detail={"code": 500, "error": True, "description": "Internal server error"}
         )
 
-@app.get("/api/id/{slug}/cast")
+@app.get("/api/details/{slug}/cast")
 async def get_drama_cast(slug: str):
     """Get cast information for a drama"""
     try:
@@ -80,7 +80,7 @@ async def get_drama_cast(slug: str):
             detail={"code": 500, "error": True, "description": "Internal server error"}
         )
 
-@app.get("/api/id/{slug}/episodes")
+@app.get("/api/details/{slug}/episodes")
 async def get_drama_episodes(slug: str):
     """Get episode details for a drama"""
     try:
@@ -100,7 +100,7 @@ async def get_drama_episodes(slug: str):
             detail={"code": 500, "error": True, "description": "Internal server error"}
         )
 
-@app.get("/api/id/{slug}/reviews")
+@app.get("/api/details/{slug}/reviews")
 async def get_drama_reviews(slug: str):
     """Get reviews for a drama"""
     try:
@@ -216,8 +216,8 @@ async def get_user_drama_list(user_id: str):
 @app.get("/api/health")
 async def health_check():
     """Health check endpoint"""
-    return {"status": "healthy", "message": "MyDramaList Scraper API is running"}
+    return {"status": "healthy", "message": "we healthy!!"}
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=7000)
+    uvicorn.run(app, host="0.0.0.0", port=8000)
