@@ -1,7 +1,5 @@
-# MyDramaList API
-
 <div align="center">
-  <img src="docs/img.png" alt="MDL API Banner" width="100%" />
+  <img src="docs/img.png" alt="MDL API Banner" width="10%" height="10%" />
   <br />
   <br />
 
@@ -11,7 +9,7 @@
 
   <h3>The unofficial API for MyDramaList.com</h3>
   
-  [Quick Start](#quick-start) • [Features](#features) • [Documentation](docs.md)
+  [Quick Start](#quick-start) • [Features](#features) • [Documentation](docs/docs.md)
 
 </div>
 
